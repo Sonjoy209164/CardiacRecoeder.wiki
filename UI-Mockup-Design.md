@@ -4,7 +4,7 @@ Welcome to the UI mockup introduction for the HeartRate app! This section provid
 ![main](https://github.com/Sonjoy209164/CardiacRecoeder/assets/66799652/b5f4b64c-9562-428b-a1bf-79f0b13e1253)
 
 
-## # 1. The Homepage with spash screen
+## 1. The Homepage with spash screen
 
 ![starting](https://github.com/Sonjoy209164/CardiacRecoeder/assets/66799652/6aabba00-ab7c-4007-81df-2c324499c43d)
 
