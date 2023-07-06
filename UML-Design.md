@@ -1,4 +1,5 @@
 ## Here's the Design
 
-![IMG-20230706-WA0026](https://github.com/Sonjoy209164/CardiacRecoeder/assets/127896157/80d50090-f1d1-44f4-8344-7d2bdbc34d20)
+
+![uml](https://github.com/Sonjoy209164/CardiacRecoeder/assets/66799652/95216d7a-5222-429a-8b8e-142380c315e5)
 
