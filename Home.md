@@ -7,3 +7,5 @@ HeartRate Recorder boasts a sleek and intuitive interface, allowing for easy nav
 Developed by Sonjoy Roy and Safwan Zaher Asif, HeartRate Recorder is the culmination of our dedication and expertise in mobile application development. We are committed to revolutionizing the way individuals manage their heart health, and we invite you to join us on this transformative journey.
 
 Embrace HeartRate Recorder as your trusted companion on the path to a healthier and happier life. Let us empower you to take control of your heart health and embark on a remarkable transformation towards overall well-being.
+
+**nextpage:** [Work Distribution](https://github.com/Sonjoy209164/CardiacRecoeder/wiki/Work-Distribuition)
